@@ -1,5 +1,5 @@
 Welcome to the GithubActionsDemo wiki!
 
-TOC: 
-1. Branching Strategy.
+TOC: <br>
+1.[Branching Strategy](https://github.com/mo-alaa/GithubActionsDemo/wiki/Branching-Strategy)<br>
 2. Feature 2.
